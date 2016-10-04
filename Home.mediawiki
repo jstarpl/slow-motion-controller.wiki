@@ -1,0 +1,3 @@
+== Welcome to the Slow Motion Controller wiki! ==
+
+You can find a summary of the available keyboard shortcuts here: [[Keyboard-shortcuts]]
